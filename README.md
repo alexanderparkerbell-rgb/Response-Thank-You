@@ -1,1 +1,4 @@
-# Response-Thank-You
+Thank You       body {       margin: 0;       font-family: Arial, Helvetica, sans-serif;       background: #f6f7f9;       display: flex;       justify-content: center;       align-items: center;       height: 100vh;       color: #1a1a1a;       text-align: center;     }     .container {       max-width: 520px;       padding: 40px 24px;       background: #ffffff;       border-radius: 12px;       box-shadow: 0 8px 24px rgba(0,0,0,0.08);     }     .logo {       margin-bottom: 24px;     }     .logo img {       max-width: 30px;       height: auto;     }     .message {       font-size: 18px;       line-height: 1.6;     }     .message strong {       display: block;       margin-bottom: 10px;       font-size: 20px;     }
+![The Snapshot Logo](https://www.dropbox.com/scl/fi/y8w2r95hm8rvgadpu7pwa/The-Snapshot-Logo.png?rlkey=hefocy1aoxu3v9ihxbyinz42i&st=y5irq61r&raw=1)
+**👍 Thanks for the feedback.**       Your response has been recorded by the Employee Ownership Council.
+You can close this tab now.
